@@ -1,6 +1,6 @@
 # Awesome-Medical-Scheduling
 
-# Top Medical Scheduling Platforms Ecosystem
+## Top Medical Scheduling Platforms Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Patient Appointment Booking, Provider Scheduling, Online Self-Scheduling, EHR Integration & Access Management*  
