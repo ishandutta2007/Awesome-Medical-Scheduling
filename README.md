@@ -49,6 +49,7 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 | **[Healthie](https://www.gethealthie.com/)** | 🥗 All-in-one platform for wellness and healthcare practices with robust scheduling, client management, telehealth, and EHR capabilities. | ~$24.3M Revenue | Starts at $19.99/month | 14-day free trial |
 | **[DrChrono](https://www.drchrono.com/)** | 📱 EHR and practice management platform with integrated scheduling, patient engagement, and mobile clinical workflows. | ~$24.4M Revenue ($57.6M Valuation) | Starts at ~$199/month (per provider) | 30-day free trial (Request/demo-based feature access) |
 | **[10to8](https://10to8.com/)** | 🔔 Online appointment booking and scheduling software used across healthcare and other service industries with calendar and reminder features. | Estimated <$10M (Acquired by Sign In Solutions) | Free plan; Paid starts at $7.20/month | Free forever plan available (Up to 100 appointments/month & 2 staff logins) |
+| **[Workforce Wave](https://www.workforcewave.com/)** | 📞 AI phone receptionist for medical and dental practices that answers patient calls 24/7, books appointments, handles recalls, and covers after-hours answering, with HIPAA-compliant workflows. | Independent (Charleston, SC) | Contact for pricing | Contact for a demo |
 
 ---
 
